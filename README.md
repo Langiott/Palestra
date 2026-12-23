@@ -5,70 +5,106 @@ Per ogni esercizio vedi la foto del macchinario, il movimento, i muscoli che all
 
 Funziona anche senza rete e si può installare sul telefono come un'app vera.
 
----
+<table>
+<tr>
+<td width="260"><img src="docs/1-scheda.png" width="240" alt="Scheda A"></td>
+<td>
 
-## 1. La scheda
+### 1. La scheda
 
 Ogni scheda è divisa per gruppi muscolari. Per ogni esercizio vedi foto, serie, ripetizioni e recupero.
-Tocca un esercizio per aprirlo. Con **Foto / Tabella** scegli come vedere l'elenco.
 
-<img src="docs/1-scheda.png" width="320" alt="Scheda A">
+Tocca un esercizio per aprirlo.
 
-## 2. Il dettaglio dell'esercizio
+Con **Foto / Tabella** scegli come vedere l'elenco.
+
+</td>
+</tr>
+<tr>
+<td><img src="docs/2-esercizio.png" width="240" alt="Dettaglio esercizio"></td>
+<td>
+
+### 2. Il dettaglio dell'esercizio
 
 In alto c'è la foto. Con **Macchinario / Movimento / Muscoli** scegli cosa vedere.
-Con i pulsanti in alto a destra puoi **scattare** o **scegliere dalla galleria** la foto del tuo macchinario.
+Con i pulsanti in alto a destra **scatti** o **scegli dalla galleria** la foto del tuo macchinario.
 
 Nella sezione **Serie, ripetizioni, recupero e note**:
 
-| Cella | Cosa scrivi | Esempio |
-|---|---|---|
-| Serie | quante serie (con − e +) | `3` |
-| Ripetizioni | ripetizioni per serie | `12` |
-| Recupero | pausa tra le serie | `1'30"` |
-| Note | quello che vuoi ricordare | altezza sedile, presa… |
+- **Serie**: quante serie, con − e + (es. `3`)
+- **Ripetizioni**: ripetizioni per serie (es. `12`)
+- **Recupero**: pausa tra le serie (es. `1'30"`)
+- **Note**: altezza sedile, presa…
 
 Poi tocca **Salva** in alto: salva tutto insieme.
 
-<img src="docs/2-esercizio.png" width="320" alt="Dettaglio esercizio">
+</td>
+</tr>
+<tr>
+<td><img src="docs/3-muscoli.png" width="240" alt="Muscoli allenati"></td>
+<td>
 
-## 3. I muscoli che alleni
+### 3. I muscoli che alleni
 
 Con **Muscoli** vedi il corpo davanti e dietro:
+
 - **colore pieno** = muscoli principali
 - **colore chiaro** = muscoli secondari
 
 Sotto c'è anche l'elenco scritto.
 
-<img src="docs/3-muscoli.png" width="320" alt="Muscoli allenati">
+</td>
+</tr>
+<tr>
+<td><img src="docs/4-esercizi.png" width="240" alt="Esercizi"></td>
+<td>
 
-## 4. Esercizi e le tue schede
+### 4. Gli esercizi
 
 Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degli addominali.
 
-<img src="docs/4-esercizi.png" width="320" alt="Esercizi">
+</td>
+</tr>
+<tr>
+<td><img src="docs/5-nuova-scheda.png" width="240" alt="Nuova scheda"></td>
+<td>
 
-**Creare una scheda tua:**
+### 5. Crea la tua scheda
+
 1. Tocca **+**.
 2. Scrivi il nome della scheda.
 3. Spunta la casella prima di ogni esercizio che vuoi.
 4. Tocca **Salva**.
 
-<img src="docs/5-nuova-scheda.png" width="320" alt="Nuova scheda">
+</td>
+</tr>
+<tr>
+<td><img src="docs/7-mia-scheda.png" width="240" alt="La mia scheda"></td>
+<td>
+
+### 6. Le tue schede
 
 Le tue schede compaiono in alto come pulsanti: toccane una per **vederla**.
-Con la **matita** cambi il nome o gli esercizi, oppure la elimini. Con **Tutti** torni all'elenco completo.
 
-<img src="docs/7-mia-scheda.png" width="320" alt="La mia scheda">
+Con la **matita** cambi il nome o gli esercizi, oppure la elimini.
 
-## 5. Il calendario
+Con **Tutti** torni all'elenco completo.
+
+</td>
+</tr>
+<tr>
+<td><img src="docs/6-calendario.png" width="240" alt="Calendario"></td>
+<td>
+
+### 7. Il calendario
 
 Tocca un giorno per segnare quale scheda hai fatto: ogni tocco passa ad **A → B → C → vuoto**.
+
 Con **Esercizi** vedi l'allenamento di oggi e spunti le serie fatte.
 
-<img src="docs/6-calendario.png" width="320" alt="Calendario">
-
----
+</td>
+</tr>
+</table>
 
 ## I tuoi dati
 
