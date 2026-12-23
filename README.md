@@ -12,12 +12,6 @@ In palestra non ricordo mai il nome del macchinario e l'esercizio associato. Per
 - **Creare le tue schede** scegliendo tra gli esercizi di CrossFit e addominali.
 - **Segnare gli allenamenti** sul calendario e spuntare le serie fatte.
 
-### Perché è comoda
-
-- **Funziona senza internet**: in palestra il segnale spesso non c'è, l'app si apre lo stesso.
-- **Si installa come un'app**: un'icona sulla schermata Home del telefono, nessun negozio di app.
-- **I dati restano sul tuo telefono** e puoi farne una copia quando vuoi.
-
 ---
 
 <table>
