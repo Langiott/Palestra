@@ -143,7 +143,28 @@ Serve a tenere il conto degli allenamenti.
 **Tocca un giorno** per segnare quale scheda hai fatto. Ogni tocco cambia la lettera: **A → B → C → vuoto**.
 Il giorno di oggi ha il bordo; i giorni futuri non si possono segnare.
 
-In **Esercizi** vedi la scheda di oggi con un quadratino per ogni serie: **spuntalo quando la finisci** e parte da solo il timer del recupero.
+Accanto a **Calendario** c'è il pulsante **Esercizi**: è l'allenamento di oggi (vedi punto 8).
+
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="docs/8-calendario-esercizi.png" width="240" alt="Calendario, esercizi di oggi"></td>
+<td valign="top">
+
+### 8. Calendario → Esercizi: l'allenamento di oggi
+
+È la pagina da tenere aperta **mentre ti alleni**.
+
+Vai su **Calendario** e tocca **Esercizi**. In alto a destra scegli la scheda **A**, **B** o **C** (se oggi l'hai già segnata sul calendario, è già scelta).
+
+Ogni esercizio ha **un quadratino per ogni serie**:
+- finita una serie, **tocca il quadratino**: compare la ✓
+- parte da solo il **timer del recupero**, in basso
+- se sbagli, ritocca il quadratino e la ✓ si toglie
+
+Quando tutti i quadratini sono spuntati, l'esercizio risulta **fatto oggi** anche nella scheda.
+
+Tocca il **nome** di un esercizio per aprirne il dettaglio.
 
 </td>
 </tr>
