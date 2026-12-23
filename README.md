@@ -7,8 +7,8 @@ Funziona anche senza rete e si può installare sul telefono come un'app vera.
 
 <table>
 <tr>
-<td width="260"><img src="docs/1-scheda.png" width="240" alt="Scheda A"></td>
-<td>
+<td width="260" valign="top"><img src="docs/1-scheda.png" width="240" alt="Scheda A"></td>
+<td valign="top">
 
 ### 1. La scheda
 
@@ -21,8 +21,8 @@ Con **Foto / Tabella** scegli come vedere l'elenco.
 </td>
 </tr>
 <tr>
-<td><img src="docs/2-esercizio.png" width="240" alt="Dettaglio esercizio"></td>
-<td>
+<td valign="top"><img src="docs/2-esercizio.png" width="240" alt="Dettaglio esercizio"></td>
+<td valign="top">
 
 ### 2. Il dettaglio dell'esercizio
 
@@ -41,8 +41,8 @@ Poi tocca **Salva** in alto: salva tutto insieme.
 </td>
 </tr>
 <tr>
-<td><img src="docs/3-muscoli.png" width="240" alt="Muscoli allenati"></td>
-<td>
+<td valign="top"><img src="docs/3-muscoli.png" width="240" alt="Muscoli allenati"></td>
+<td valign="top">
 
 ### 3. I muscoli che alleni
 
@@ -56,8 +56,8 @@ Sotto c'è anche l'elenco scritto.
 </td>
 </tr>
 <tr>
-<td><img src="docs/4-esercizi.png" width="240" alt="Esercizi"></td>
-<td>
+<td valign="top"><img src="docs/4-esercizi.png" width="240" alt="Esercizi"></td>
+<td valign="top">
 
 ### 4. Gli esercizi
 
@@ -66,8 +66,8 @@ Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degl
 </td>
 </tr>
 <tr>
-<td><img src="docs/5-nuova-scheda.png" width="240" alt="Nuova scheda"></td>
-<td>
+<td valign="top"><img src="docs/5-nuova-scheda.png" width="240" alt="Nuova scheda"></td>
+<td valign="top">
 
 ### 5. Crea la tua scheda
 
@@ -79,8 +79,8 @@ Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degl
 </td>
 </tr>
 <tr>
-<td><img src="docs/7-mia-scheda.png" width="240" alt="La mia scheda"></td>
-<td>
+<td valign="top"><img src="docs/7-mia-scheda.png" width="240" alt="La mia scheda"></td>
+<td valign="top">
 
 ### 6. Le tue schede
 
@@ -93,8 +93,8 @@ Con **Tutti** torni all'elenco completo.
 </td>
 </tr>
 <tr>
-<td><img src="docs/6-calendario.png" width="240" alt="Calendario"></td>
-<td>
+<td valign="top"><img src="docs/6-calendario.png" width="240" alt="Calendario"></td>
+<td valign="top">
 
 ### 7. Il calendario
 
