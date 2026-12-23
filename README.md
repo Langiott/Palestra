@@ -140,8 +140,10 @@ Ogni scheda che crei diventa un **pulsante in alto**: toccala e vedi solo i suoi
 
 Serve a tenere il conto degli allenamenti.
 
-**Tocca un giorno** per segnare quale scheda hai fatto. Ogni tocco cambia la lettera: **A → B → C → vuoto**.
+**Tocca un giorno** per segnare quale scheda hai fatto. Ogni tocco cambia la lettera: **A > B > C > vuoto**.
 Il giorno di oggi ha il bordo; i giorni futuri non si possono segnare.
+
+**Nell'esempio:** lunedì 14 e lunedì 21 Scheda **A** (rosso), mercoledì 16 e oggi, mercoledì 23, Scheda **B** (blu), venerdì 18 Scheda **C** (giallo). Le caselle grigie sono i giorni di riposo.
 
 Accanto a **Calendario** c'è il pulsante **Esercizi**: è l'allenamento di oggi (vedi punto 8).
 
@@ -151,7 +153,7 @@ Accanto a **Calendario** c'è il pulsante **Esercizi**: è l'allenamento di oggi
 <td valign="top"><img src="docs/8-calendario-esercizi.png" width="240" alt="Calendario, esercizi di oggi"></td>
 <td valign="top">
 
-### 8. Calendario → Esercizi: l'allenamento di oggi
+### 8. Calendario > Esercizi: l'allenamento di oggi
 
 È la pagina da tenere aperta **mentre ti alleni**.
 
@@ -159,8 +161,12 @@ Vai su **Calendario** e tocca **Esercizi**. In alto a destra scegli la scheda **
 
 Ogni esercizio ha **un quadratino per ogni serie**:
 - finita una serie, **tocca il quadratino**: compare la ✓
-- parte da solo il **timer del recupero**, in basso
+- parte da solo il **timer del recupero**, nella barra in basso
 - se sbagli, ritocca il quadratino e la ✓ si toglie
+
+Nella barra del timer: **+30 s** aggiunge 30 secondi, **Chiudi** lo ferma. Dopo l'ultima serie di un esercizio il timer non parte, perché passi all'esercizio dopo.
+
+**Nell'esempio (Scheda A):** Cyclette, Leg extension e Split hack squat sono finiti, del Leg press bridge sono fatte 2 serie su 4 e il timer in basso conta il recupero (1:27). Gli altri esercizi sono ancora da fare.
 
 Quando tutti i quadratini sono spuntati, l'esercizio risulta **fatto oggi** anche nella scheda.
 
@@ -177,15 +183,15 @@ Tocca il **nome** di un esercizio per aprirne il dettaglio.
 Tutto quello che scrivi (pesi, note, schede, calendario e foto) resta **solo sul tuo telefono**: nessuno lo vede.
 
 Se cambi o resetti il telefono i dati si perdono, quindi ogni tanto **fai una copia**:
-- **⚙ Impostazioni → Salva copia**: scarica un file con tutti i dati.
-- **⚙ Impostazioni → Ripristina copia**: scegli quel file e i dati tornano.
+- **⚙ Impostazioni > Salva copia**: scarica un file con tutti i dati.
+- **⚙ Impostazioni > Ripristina copia**: scegli quel file e i dati tornano.
 
 ## Come aprirla
 
 L'app è fatta di file normali (HTML, CSS e JavaScript): non serve installare programmi.
 
 - **Sul computer:** apri il file `index.html` con il browser.
-- **Sul telefono:** metti la cartella su un sito, per esempio con **GitHub Pages** (Settings → Pages → branch `main`). Apri l'indirizzo dal telefono e scegli **Aggiungi a schermata Home**: compare l'icona come un'app.
+- **Sul telefono:** metti la cartella su un sito, per esempio con **GitHub Pages** (Settings > Pages > branch `main`). Apri l'indirizzo dal telefono e scegli **Aggiungi a schermata Home**: compare l'icona come un'app.
 
 ## Come è fatta
 
