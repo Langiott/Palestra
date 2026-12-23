@@ -133,7 +133,7 @@ Ogni scheda che crei diventa un **pulsante in alto**: toccala e vedi solo i suoi
 </td>
 </tr>
 <tr>
-<td valign="top"><img src="docs/6-calendario.png" width="240" alt="Calendario"></td>
+<td valign="top"><img src="docs/6-calendario-esempio.png" width="240" alt="Calendario"></td>
 <td valign="top">
 
 ### 7. Il calendario
@@ -150,7 +150,7 @@ Accanto a **Calendario** c'è il pulsante **Esercizi**: è l'allenamento di oggi
 </td>
 </tr>
 <tr>
-<td valign="top"><img src="docs/8-calendario-esercizi.png" width="240" alt="Calendario, esercizi di oggi"></td>
+<td valign="top"><img src="docs/8-oggi-spunte.png" width="240" alt="Calendario, esercizi di oggi"></td>
 <td valign="top">
 
 ### 8. Calendario > Esercizi: l'allenamento di oggi
