@@ -1,22 +1,43 @@
 # Scheda palestra
 
-Un'app per il telefono con la scheda di allenamento: **Scheda A, B e C**, gli **esercizi** (CrossFit e addominali) e il **calendario**.
-Per ogni esercizio vedi la foto del macchinario, il movimento, i muscoli che alleni, e puoi cambiare serie, ripetizioni, recupero e note.
+**Scheda palestra** è la scheda di allenamento sul telefono, al posto del foglio di carta.
+In palestra la apri, scegli la scheda del giorno e per ogni esercizio sai subito **cosa fare, su quale macchinario e quali muscoli alleni**.
 
-Funziona anche senza rete e si può installare sul telefono come un'app vera.
+### Cosa puoi fare
+
+- **Seguire le schede A, B e C**: esercizi divisi per gruppo muscolare, con serie, ripetizioni e recupero.
+- **Vedere come si fa un esercizio**: la foto del macchinario, il movimento e i muscoli che lavorano.
+- **Cambiare la scheda quando vuoi**: serie, ripetizioni e recupero si correggono in un attimo, ed è possibile aggiungere note personali.
+- **Creare le tue schede** scegliendo tra gli esercizi di CrossFit e addominali.
+- **Segnare gli allenamenti** sul calendario e spuntare le serie fatte.
+
+### Perché è comoda
+
+- **Funziona senza internet**: in palestra il segnale spesso non c'è, l'app si apre lo stesso.
+- **Si installa come un'app**: un'icona sulla schermata Home del telefono, nessun negozio di app.
+- **I dati restano sul tuo telefono** e puoi farne una copia quando vuoi.
+
+---
 
 <table>
 <tr>
 <td width="260" valign="top"><img src="docs/1-scheda.png" width="240" alt="Scheda A"></td>
 <td valign="top">
 
-### 1. La scheda
+### 1. La scheda del giorno
 
-Ogni scheda è divisa per gruppi muscolari. Per ogni esercizio vedi foto, serie, ripetizioni e recupero.
+In alto scegli **Scheda A**, **B** o **C**.
 
-Tocca un esercizio per aprirlo.
+Gli esercizi sono raggruppati per zona (riscaldamento, gambe, addominali…). Per ognuno vedi:
+- la **foto** del macchinario
+- **serie x ripetizioni** (es. `3x12`)
+- il **recupero** tra una serie e l'altra
 
-Con **Foto / Tabella** scegli come vedere l'elenco.
+Il pulsante a destra mostra **il peso usato l'ultima volta**: toccalo per aggiornarlo.
+
+Con **Foto / Tabella** passi dall'elenco con le immagini a una tabella compatta, comoda da leggere al volo.
+
+**Tocca un esercizio** per aprire il dettaglio.
 
 </td>
 </tr>
@@ -26,17 +47,27 @@ Con **Foto / Tabella** scegli come vedere l'elenco.
 
 ### 2. Il dettaglio dell'esercizio
 
-In alto c'è la foto. Con **Macchinario / Movimento / Muscoli** scegli cosa vedere.
-Con i pulsanti in alto a destra **scatti** o **scegli dalla galleria** la foto del tuo macchinario.
+Qui trovi tutto quello che serve per fare bene l'esercizio.
 
-Nella sezione **Serie, ripetizioni, recupero e note**:
+**In alto** scegli cosa guardare:
+- **Macchinario**: la foto dell'attrezzo, per riconoscerlo in palestra
+- **Movimento**: l'animazione di come si esegue
+- **Muscoli**: quali muscoli alleni (vedi punto 3)
 
-- **Serie**: quante serie, con − e + (es. `3`)
-- **Ripetizioni**: ripetizioni per serie (es. `12`)
-- **Recupero**: pausa tra le serie (es. `1'30"`)
-- **Note**: altezza sedile, presa…
+Con 📷 puoi **mettere la foto del macchinario della tua palestra**, scattandola o prendendola dalla galleria.
 
-Poi tocca **Salva** in alto: salva tutto insieme.
+**Sotto** c'è un consiglio su come eseguirlo bene.
+
+**Per cambiare l'esercizio** apri *Serie, ripetizioni, recupero e note*:
+
+| Cella | Cosa scrivi | Esempio |
+|---|---|---|
+| Serie | quante volte ripeti l'esercizio | `3` |
+| Ripetizioni | quanti movimenti per ogni serie | `12` |
+| Recupero | quanto ti riposi tra le serie | `1'30"` |
+| Note | quello che vuoi ricordarti | sedile al 4, presa larga |
+
+Tocca **Salva**: salva tutto insieme e la scheda si aggiorna subito.
 
 </td>
 </tr>
@@ -46,12 +77,14 @@ Poi tocca **Salva** in alto: salva tutto insieme.
 
 ### 3. I muscoli che alleni
 
-Con **Muscoli** vedi il corpo davanti e dietro:
+Toccando **Muscoli** vedi il corpo **davanti e dietro**, con i muscoli colorati:
 
-- **colore pieno** = muscoli principali
-- **colore chiaro** = muscoli secondari
+- **colore pieno** = muscoli **principali**, quelli che lavorano di più
+- **colore chiaro** = muscoli **secondari**, che aiutano nel movimento
 
-Sotto c'è anche l'elenco scritto.
+Sotto il disegno c'è l'elenco con il nome di ogni muscolo, anche quello scientifico.
+
+Serve a capire **cosa stai allenando** e a sentire il muscolo giusto mentre fai l'esercizio.
 
 </td>
 </tr>
@@ -59,9 +92,13 @@ Sotto c'è anche l'elenco scritto.
 <td valign="top"><img src="docs/4-esercizi.png" width="240" alt="Esercizi"></td>
 <td valign="top">
 
-### 4. Gli esercizi
+### 4. Tutti gli esercizi
 
-Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degli addominali.
+Tocca **Esercizi** in alto a destra per aprire l'elenco completo degli esercizi di **CrossFit** e **addominali**: cardio, corpo libero, bilanciere, kettlebell e altri.
+
+Ogni esercizio si apre come quelli delle schede, con foto, movimento e muscoli.
+
+In alto ci sono le **tue schede** e il pulsante **+** per crearne una nuova.
 
 </td>
 </tr>
@@ -71,10 +108,14 @@ Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degl
 
 ### 5. Crea la tua scheda
 
+Vuoi un allenamento tutto tuo? Bastano 4 passaggi:
+
 1. Tocca **+**.
-2. Scrivi il nome della scheda.
-3. Spunta la casella prima di ogni esercizio che vuoi.
+2. Scrivi il **nome** della scheda (es. *Cardio veloce*).
+3. **Spunta la casella** accanto a ogni esercizio che vuoi fare. Sopra vedi quanti ne hai scelti.
 4. Tocca **Salva**.
+
+Se cambi idea, **Annulla** chiude senza salvare niente.
 
 </td>
 </tr>
@@ -84,11 +125,10 @@ Tocca **Esercizi** in alto a destra: trovi tutti gli esercizi di CrossFit e degl
 
 ### 6. Le tue schede
 
-Le tue schede compaiono in alto come pulsanti: toccane una per **vederla**.
+Ogni scheda che crei diventa un **pulsante in alto**: toccala e vedi solo i suoi esercizi.
 
-Con la **matita** cambi il nome o gli esercizi, oppure la elimini.
-
-Con **Tutti** torni all'elenco completo.
+- Con la **matita ✏️** cambi il nome, aggiungi o togli esercizi, oppure **elimini** la scheda.
+- Con **Tutti** torni all'elenco completo degli esercizi.
 
 </td>
 </tr>
@@ -98,33 +138,41 @@ Con **Tutti** torni all'elenco completo.
 
 ### 7. Il calendario
 
-Tocca un giorno per segnare quale scheda hai fatto: ogni tocco passa ad **A → B → C → vuoto**.
+Serve a tenere il conto degli allenamenti.
 
-Con **Esercizi** vedi l'allenamento di oggi e spunti le serie fatte.
+**Tocca un giorno** per segnare quale scheda hai fatto. Ogni tocco cambia la lettera: **A → B → C → vuoto**.
+Il giorno di oggi ha il bordo; i giorni futuri non si possono segnare.
+
+In **Esercizi** vedi la scheda di oggi con un quadratino per ogni serie: **spuntalo quando la finisci** e parte da solo il timer del recupero.
 
 </td>
 </tr>
 </table>
 
+---
+
 ## I tuoi dati
 
-I dati restano **solo sul telefono**: pesi, note, schede, calendario e foto.
-Ogni tanto fai una copia: **⚙ Impostazioni → Salva copia**. Per rimetterla: **Ripristina copia**.
+Tutto quello che scrivi (pesi, note, schede, calendario e foto) resta **solo sul tuo telefono**: nessuno lo vede.
+
+Se cambi o resetti il telefono i dati si perdono, quindi ogni tanto **fai una copia**:
+- **⚙ Impostazioni → Salva copia**: scarica un file con tutti i dati.
+- **⚙ Impostazioni → Ripristina copia**: scegli quel file e i dati tornano.
 
 ## Come aprirla
 
-L'app è fatta di file normali (HTML, CSS e JavaScript), senza installare niente.
+L'app è fatta di file normali (HTML, CSS e JavaScript): non serve installare programmi.
 
-- **Sul computer:** apri `index.html` con il browser.
-- **Sul telefono:** pubblica la cartella su un sito (per esempio GitHub Pages), apri l'indirizzo e scegli **Aggiungi a schermata Home**.
+- **Sul computer:** apri il file `index.html` con il browser.
+- **Sul telefono:** metti la cartella su un sito, per esempio con **GitHub Pages** (Settings → Pages → branch `main`). Apri l'indirizzo dal telefono e scegli **Aggiungi a schermata Home**: compare l'icona come un'app.
 
-## File principali
+## Come è fatta
 
 | File | A cosa serve |
 |---|---|
 | `index.html` | tutta l'app: schede, esercizi, dettaglio, calendario |
-| `dati.js` | salvataggio sul telefono e copia di backup |
+| `dati.js` | salva i dati sul telefono e crea la copia di backup |
 | `anatomia.js` | il disegno del corpo per la vista Muscoli |
-| `sw.js` | fa funzionare l'app anche senza rete |
+| `sw.js` | fa funzionare l'app anche senza internet |
 | `img/` | foto dei macchinari e dei movimenti |
 | `docs/` | le immagini di questo README |
