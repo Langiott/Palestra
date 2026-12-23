@@ -1,7 +1,8 @@
 # Scheda palestra
 
 **Scheda palestra** è la scheda di allenamento sul telefono, al posto del foglio di carta.
-In palestra la apri, scegli la scheda del giorno e per ogni esercizio sai subito **cosa fare, su quale macchinario e quali muscoli alleni**.
+
+In palestra non ricordo mai il nome del macchinario e l'esercizio associato. Per questo, con questa app posso vedere **a quale macchina corrisponde** ogni esercizio e **che tipo di movimento devo fare**. Posso anche scegliere **quante ripetizioni fare**, il **tempo di recupero** e molto altro.
 
 ### Cosa puoi fare
 
